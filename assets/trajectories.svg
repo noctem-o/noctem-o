@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="title desc">
+<title id="title">George Gallagher · Recension Research</title>
+<desc id="desc">An illustration of paths that diverge and converge between two fixed points.</desc>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#091519"/><stop offset="1" stop-color="#10282c"/></linearGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#9ecbc8" opacity=".24"/></pattern>
+</defs>
+<rect width="1200" height="264" rx="18" fill="url(#bg)"/>
+<rect x="590" width="590" height="260" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="57" y="88" font-size="19" font-weight="bold" letter-spacing="4" fill="#81e6c5">RECENSION RESEARCH</text>
+ <text x="52" y="169" font-size="64" textLength="505" lengthAdjust="spacingAndGlyphs" letter-spacing="-2.5" font-weight="bold" fill="#f1f7f6">George Gallagher</text>
+</g>
+<g fill="none" stroke-linecap="round">
+ <path d="M630 130 C730 130 730 -14 850 40 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 -4 850 46 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 6 850 52 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 16 850 58 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 26 850 64 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 36 850 70 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 46 850 76 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 56 850 82 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 66 850 88 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 76 850 94 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 86 850 100 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 96 850 106 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 106 850 112 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 116 850 118 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 126 850 124 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 136 850 130 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 146 850 136 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 156 850 142 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 166 850 148 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 176 850 154 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 186 850 160 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 196 850 166 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 206 850 172 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 216 850 178 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 226 850 184 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 236 850 190 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 246 850 196 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 256 850 202 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 266 850 208 S1030 130 1130 130" stroke="#83efe0" opacity=".24"/>
+ <path d="M630 130 C730 130 730 -14 850 40 S1030 130 1130 130" stroke="#80f6d6" stroke-width="3"/>
+ <path d="M630 130 C765 130 770 236 896 194 S1030 130 1130 130" stroke="#ffc691" stroke-width="3"/>
+ <path d="M630 130 C730 130 730 266 850 208 S1030 130 1130 130" stroke="#49a39e" stroke-width="2"/>
+ <path d="M630 130H1130" stroke="#d4fcf0" stroke-dasharray="3 7" opacity=".55"/>
+ <g stroke="#8cf0d1" stroke-width="2"><circle cx="630" cy="130" r="13"/><circle cx="1130" cy="130" r="13"/></g>
+</g>
+<g fill="#dcfff6"><circle cx="630" cy="130" r="6"/><circle cx="1130" cy="130" r="6"/><circle cx="850" cy="40" r="5"/></g>
+<circle cx="896" cy="194" r="5" fill="#ffd0a5"/>
+</svg>
