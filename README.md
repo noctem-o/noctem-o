@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/noctem-o/noctem-o/main/assets/trajectories.svg" width="100%" alt="George Gallagher · Recension Research">
-</p>
-
-<p align="center">
-  Founder and engineer at <a href="https://recensionresearch.co.uk"><strong>Recension Research</strong></a> &nbsp; · &nbsp; Greater Manchester, UK
-</p>
-
 ## What does the final answer hide?
 
 I build instruments to study how AI systems work. Sometimes that means running a coding agent four times and comparing the routes it took. Sometimes it means turning down one attention head in a tiny transformer and watching what changes downstream.
